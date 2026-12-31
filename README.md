@@ -12,11 +12,11 @@ From bits to operating systems: [CS:APP](./01-csapp/), [data structures](./02-da
 
 ## Search trees in C
 
-| Source | Reference | Demos and tests |
+| Code | API and notes | Demos and tests |
 | --- | --- | --- |
 | **[AVL tree][avl-c]** | [Header][avl-h] / [Rotations (PDF)][avl-pdf] / [Build guide][avl-guide] | [Rebuild a BST and check balance][avl-demo] |
 | **[Splay tree][splay-c]** | [Header][splay-h] / [Exercises (PDF)][splay-pdf] | [Search for 15, then delete 20][splay-demo] |
-| **[B-tree][btree-c]** | [Header and invariants][btree-h] | [Deletion tests and timing runs][btree-tests] |
+| **[B-tree][btree-c]** | [Header and invariants][btree-h] | [Tests and timings][btree-tests] |
 
 ## Java implementations
 
